@@ -44,7 +44,7 @@ Every arm of a cross reaches the faces of its voxel, so neighbouring blocks alwa
 1. Download this repository with **Code → Download ZIP** and unzip it, or clone it:
 
    ```bash
-   git clone https://github.com/javi-arch/jfs-grasshopper-topology-voxels.git
+   git clone https://github.com/javi-arch/grasshopper-topology-voxels.git
    ```
 
 2. Install tOpos from food4rhino by following its `INSTALL.txt`: copy `tOpos.gha` and its DLL files to the Grasshopper components folder (**File → Special Folders → Components Folder** in Grasshopper), copy the two files in `UserObject` to the user objects folder, and unblock every file in **Properties** if Windows blocked the download.

@@ -15,7 +15,7 @@ First tagged release. The optimisation and the voxel stage work as before: rerun
 
 ### Changed
 
-- The repository is now called `jfs-grasshopper-topology-voxels` (it was `topo-optimisation-voxel-population-gh`; GitHub redirects the old address).
+- The repository is now called `grasshopper-topology-voxels` (it was `topo-optimisation-voxel-population-gh`; GitHub redirects the old address).
 - `script.gh` is now `topo-optimisation-voxel-population.gh`, and `example.3dm` is now `samples/voxel-tower-sample-rhino8.3dm`.
 - Descriptive names for the sliders that had none (`Iterations`, `Density threshold` and `Stress tolerance`), for the Python component (`Group by band`) and for the bake button (`Bake`).
 
@@ -31,4 +31,4 @@ First tagged release. The optimisation and the voxel stage work as before: rerun
 - **2023:** used in the Master's Thesis *campos alíseos* (ETSAM-UPM) and in the proposal for the Nakagin Capsule Challenge.
 - **2022-09-15:** the earliest date stored in the definition file.
 
-[1.0.0]: https://github.com/javi-arch/jfs-grasshopper-topology-voxels/releases/tag/v1.0.0
+[1.0.0]: https://github.com/javi-arch/grasshopper-topology-voxels/releases/tag/v1.0.0
