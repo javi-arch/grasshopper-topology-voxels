@@ -110,13 +110,13 @@ Version history is in [CHANGELOG.md](CHANGELOG.md).
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <a href="https://javierfidalgosaeta.com/en/#TFM"><img src="https://javierfidalgosaeta.com/public/img-tfm-campos-aliseos.png" width="300" alt="Master's Thesis campos alíseos: a voxel structure in the mist of the Anaga mountains"></a><br>
+    <td width="50%" align="center" valign="top">
+      <a href="https://javierfidalgosaeta.com/en/#TFM"><img src="https://javierfidalgosaeta.com/public/img-tfm-campos-aliseos.png" width="200" height="200" alt="Master's Thesis campos alíseos: a voxel structure in the mist of the Anaga mountains"></a><br>
       <b>Master's Thesis · ETSAM-UPM, 2023</b><br>
       <i>campos alíseos</i>, the self-sufficient commune of Punta de Anaga
     </td>
-    <td width="50%" align="center">
-      <a href="https://javierfidalgosaeta.com/public/pdf-nakagin-capsule-challenge.pdf"><img src="https://javierfidalgosaeta.com/public/img-nakagin-capsule-challenge.png" width="300" alt="Proposal for the Nakagin Capsule Challenge: a voxel lattice lining a capsule interior"></a><br>
+    <td width="50%" align="center" valign="top">
+      <a href="https://javierfidalgosaeta.com/public/pdf-nakagin-capsule-challenge.pdf"><img src="https://javierfidalgosaeta.com/public/img-nakagin-capsule-challenge.png" width="200" height="200" alt="Proposal for the Nakagin Capsule Challenge: a voxel lattice lining a capsule interior"></a><br>
       <b>Nakagin Capsule Challenge, 2023</b><br>
       Second prize
     </td>
