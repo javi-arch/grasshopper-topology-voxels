@@ -4,6 +4,9 @@
 [![Grasshopper definition](https://img.shields.io/badge/Grasshopper-definition-6BA539)](topo-optimisation-voxel-population.gh)
 [![tOpos needs NVIDIA CUDA](https://img.shields.io/badge/tOpos-NVIDIA%20CUDA-76B900)](#requirements)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Status: archived](https://img.shields.io/badge/status-archived-lightgrey)](#)
+
+> **This repository is archived.** Version 1.0.0 is the final release: the definition is complete and no longer maintained.
 
 A Grasshopper definition for Rhino 8 that finds a structural form from loads and supports, and then builds that form out of voxel blocks. [tOpos](https://www.food4rhino.com/en/app/topos) runs a 3D topology optimisation of a design domain on the GPU. The von Mises stress of each voxel that remains picks one of five blocks, from a solid cube where the stress is highest to a thin 3D cross where it is lowest, and [Human](https://www.food4rhino.com/en/app/human) places them in Rhino as block instances.
 
